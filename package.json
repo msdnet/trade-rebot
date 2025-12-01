@@ -1,0 +1,28 @@
+{
+  "name": "uniswap",
+  "version": "1.0.0",
+  "description": "\"rpc_url\": \"https://bnb-mainnet.g.alchemy.com/v2/7bp86c80R66Os8s4FQt4M\"",
+  "main": "uniswap.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "axios": "^1.13.2",
+    "dayjs": "^1.11.19",
+    "decimal.js": "^10.6.0",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "node-fetch": "^2.7.0"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "keywords": [],
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.0",
+    "hardhat": "^2.26.0"
+  }
+}
